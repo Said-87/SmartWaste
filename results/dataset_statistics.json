@@ -1,0 +1,42 @@
+{
+  "dataset_name": "TrashNet + RealWaste",
+  "source": "https://github.com/garythung/trashnet/archive/refs/heads/master.zip; https://archive.ics.uci.edu/dataset/908/realwaste",
+  "source_repository": "https://github.com/garythung/trashnet/archive/refs/heads/master.zip; https://archive.ics.uci.edu/dataset/908/realwaste",
+  "source_archive_sha256": "f3e34ac576f735ffc3ea204d9b4168decc33b896a0aa2738ca841ab7b9766622",
+  "sources": [
+    {
+      "name": "TrashNet",
+      "url": "https://github.com/garythung/trashnet/archive/refs/heads/master.zip"
+    },
+    {
+      "name": "RealWaste",
+      "url": "https://archive.ics.uci.edu/dataset/908/realwaste",
+      "mirror_url": "https://huggingface.co/datasets/shahzaibvohra/realwaste/tree/c626504f80c98ffe0d437e8ebf65a642e8d9fdba",
+      "license": "CC BY 4.0",
+      "revision": "c626504f80c98ffe0d437e8ebf65a642e8d9fdba",
+      "mapped_classes": {
+        "Cardboard": "cardboard",
+        "Glass": "glass",
+        "Metal": "metal",
+        "Paper": "paper",
+        "Plastic": "plastic",
+        "Miscellaneous Trash": "trash"
+      }
+    }
+  ],
+  "class_counts": {
+    "cardboard": 864,
+    "glass": 921,
+    "metal": 1199,
+    "paper": 1094,
+    "plastic": 1401,
+    "trash": 632
+  },
+  "total_images": 6111,
+  "corrupt_images_skipped": 0,
+  "exact_duplicates_skipped": 3,
+  "input_size": [
+    224,
+    224
+  ]
+}

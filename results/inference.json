@@ -1,0 +1,19 @@
+{
+  "threshold": 0.5,
+  "mirror": false,
+  "model": "waste_ensemble",
+  "validation": {
+    "accuracy": 0.8854961832061069,
+    "accepted": 856,
+    "total": 917,
+    "accepted_correct": 780,
+    "accepted_accuracy": 0.9112149532710281
+  },
+  "test": {
+    "accuracy": 0.8691384950926936,
+    "accepted": 851,
+    "total": 917,
+    "accepted_correct": 764,
+    "accepted_accuracy": 0.8977673325499412
+  }
+}

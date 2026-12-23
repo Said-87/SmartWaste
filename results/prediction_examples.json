@@ -1,0 +1,78 @@
+{
+  "correct": [
+    {
+      "path": "dataset/trash/trash105.jpg",
+      "actual": "trash",
+      "predicted": "trash",
+      "confidence": 0.6694359183311462
+    },
+    {
+      "path": "dataset/paper/paper96.jpg",
+      "actual": "paper",
+      "predicted": "paper",
+      "confidence": 0.9396311044692993
+    },
+    {
+      "path": "dataset/paper/paper491.jpg",
+      "actual": "paper",
+      "predicted": "paper",
+      "confidence": 0.8999782800674438
+    },
+    {
+      "path": "dataset/plastic/Plastic_859.jpg",
+      "actual": "plastic",
+      "predicted": "plastic",
+      "confidence": 0.7482306957244873
+    },
+    {
+      "path": "dataset/glass/glass396.jpg",
+      "actual": "glass",
+      "predicted": "glass",
+      "confidence": 0.8794257640838623
+    },
+    {
+      "path": "dataset/cardboard/cardboard26.jpg",
+      "actual": "cardboard",
+      "predicted": "cardboard",
+      "confidence": 0.9996449947357178
+    }
+  ],
+  "incorrect": [
+    {
+      "path": "dataset/cardboard/Cardboard_309.jpg",
+      "actual": "cardboard",
+      "predicted": "paper",
+      "confidence": 0.7985981702804565
+    },
+    {
+      "path": "dataset/plastic/Plastic_292.jpg",
+      "actual": "plastic",
+      "predicted": "trash",
+      "confidence": 0.5522146821022034
+    },
+    {
+      "path": "dataset/plastic/plastic461.jpg",
+      "actual": "plastic",
+      "predicted": "trash",
+      "confidence": 0.7009115815162659
+    },
+    {
+      "path": "dataset/trash/Miscellaneous Trash_298.jpg",
+      "actual": "trash",
+      "predicted": "cardboard",
+      "confidence": 0.5507687330245972
+    },
+    {
+      "path": "dataset/glass/glass190.jpg",
+      "actual": "glass",
+      "predicted": "metal",
+      "confidence": 0.9707857370376587
+    },
+    {
+      "path": "dataset/metal/metal379.jpg",
+      "actual": "metal",
+      "predicted": "glass",
+      "confidence": 0.622871994972229
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "scores": {
+    "MobileNetV2": 0.8516902944383861,
+    "EfficientNetB0": 0.8560523446019629,
+    "Ensemble": 0.8854961832061069
+  },
+  "winner": "Ensemble"
+}
